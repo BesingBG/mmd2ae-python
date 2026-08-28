@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Generated output
+*.jsx
+out*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
